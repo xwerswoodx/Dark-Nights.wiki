@@ -39,26 +39,24 @@
 * Sancar Atı (OSP: [buz](buz))
 
 **Kitaplar**
-
-Önemli not: Buradaki kitaplar tamamen özel olarak kodlanmış olup, kitaplar için kullanılan resource [Lav](Lav)'a ait bir OSPdir.
-* Görüşünü Genişlet
-* Kalradya'da Hızlı Gezmek
-* Daha Çok Eşya Taşıma Yöntemleri
-* Ateşi Yakala
-* Atlet Olmak
-* Savaş Ganimeti
-* Demir Adam
-* Acil Tedavi: İlk Yardım
-* Acil Tedavi: Cerrahlık
-* Acil Tedavi: Yara Bakımı
-* Binicilik: At Üstünde Okçuluk
-* Binicilik: Daha İyi At Sürmek
-* Silah Talimi: Güçlü Hasar
-* Silah Talimi: Çift Elli Silah Kullanmak
-* Silah Talimi: Fırlatmalı Silahlar
-* Silah Talimi: İyi Bir Okçu Olmak
-* Silah Talimi: Kundaklı Yay Kullanmak
-* Silah Talimi: Saldırıyı Engelle
+* Görüşünü Genişlet (Resource OSP: [Lav](Lav))
+* Kalradya'da Hızlı Gezmek (Resource OSP: [Lav](Lav))
+* Daha Çok Eşya Taşıma Yöntemleri (Resource OSP: [Lav](Lav))
+* Ateşi Yakala (Resource OSP: [Lav](Lav))
+* Atlet Olmak (Resource OSP: [Lav](Lav))
+* Savaş Ganimeti (Resource OSP: [Lav](Lav))
+* Demir Adam (Resource OSP: [Lav](Lav))
+* Acil Tedavi: İlk Yardım (Resource OSP: [Lav](Lav))
+* Acil Tedavi: Cerrahlık (Resource OSP: [Lav](Lav))
+* Acil Tedavi: Yara Bakımı (Resource OSP: [Lav](Lav))
+* Binicilik: At Üstünde Okçuluk (Resource OSP: [Lav](Lav))
+* Binicilik: Daha İyi At Sürmek (Resource OSP: [Lav](Lav))
+* Silah Talimi: Güçlü Hasar (Resource OSP: [Lav](Lav))
+* Silah Talimi: Çift Elli Silah Kullanmak (Resource OSP: [Lav](Lav))
+* Silah Talimi: Fırlatmalı Silahlar (Resource OSP: [Lav](Lav))
+* Silah Talimi: İyi Bir Okçu Olmak (Resource OSP: [Lav](Lav))
+* Silah Talimi: Kundaklı Yay Kullanmak (Resource OSP: [Lav](Lav))
+* Silah Talimi: Saldırıyı Engelle (Resource OSP: [Lav](Lav))
 
 **Yiyecekler**
 * Yaban Domuzu Eti
