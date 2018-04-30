@@ -2,7 +2,7 @@ Bildiğiniz üzere Native modülü üzerinde han ve şehirlerden asker kiralamam
 
 Daha önceki Dark Night sürümünde var olan bu özellikler bu sürümde biraz düşürülmüş ve daha dengeli bir hale getirilmiştir. Ayrıca yine köylerden ve hanlardan sizin namınıza ve ilişkinize göre daha fazla asker almanız mümkün olacaktır.
 
-** # Köyden asker alma sisteminde yapılan değişiklikler aşağıda belirtilmiştir;**
+**Köyden asker alma sisteminde yapılan değişiklikler aşağıda belirtilmiştir;**
 ***
 * **Değişiklikler:**
 * **İlişki değişkeni:**
