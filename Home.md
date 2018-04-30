@@ -6,16 +6,6 @@ Bu ansiklopedi sayfasında elimden geldikçe en iyi yardımı vermeye çalışt�
 * [Asker Kiralama](Asker-Kiralama)
 
 [v0.1]
-1. Recruiting amount of volunteer troops from villages increases with renown and relationship.
-  * module_scripts.py
-  ** Replaced:
-  *** script_update_volunteer_troops_in_village
-  
-2. Recruiting amount of troops from town tavern increases with renown.
-  * module_scripts.py
-  ** Replaced:
-  *** script_update_mercenary_units_of_towns
-  
 3. Bet count increases with renown for tournaments.
   * module_game_menus.py
   ** Replaced:
