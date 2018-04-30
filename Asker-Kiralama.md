@@ -22,16 +22,21 @@ Daha önceki Dark Night sürümünde var olan bu özellikler bu sürümde biraz 
 * _**Köyden zorla asker alma:**_
   Köyden zorla asker almak yine mümkün olan özelliklerden birisidir. Gönüllü toplamanın aksine bu özellik köy menüsünde bulunan "Saldırgan bir eylemde bulun" menüsü altındadır. Yani saldırgan bir eylemde bulunup gönüllü olan askerlerden daha fazla asker almanız, hatta ilişkiniz sıfır altında olsa bile, yine de 3 ile 9 asker arasında asker alabileceksiniz, yada çok yüksek nama sahip birisi iseniz 100 asker yerine zorla 200 hatta 300 köylünün ordunuza katılmasını sağlayabilirsiniz. Ancak bunu yaptığınız takdirde köy ile olan ilişkinizin zayıflayacağını unutmayın.
 ***
+**Şehirden paralı asker alma sisteminde yapılan değişiklikler;**
+* _**Nam değişkeni:**_
+  Köylerin aksine şehirlerdeki paralı askerlerin şehir ile bir bağlantısı olmaması neticesinde bu sistemde şehir ile olan ilişkinizin etkisi bulunmamaktadır. Bu sistemde her iki yüz (200) nam karşılığında bir adet fazladan paralı asker size katılmaya gönüllü olacaktır. Nam veya ilişkinin askerin seviyesi üzerinde herhangi bir etkisi olmayıp, iyi yada orta derece askerin çıkıp çıkmayacağı tamamen şansa bağlıdır.
+
+* _**Lord/Leydilerin asker alması:**
+  Yeni sistemlerden birisi olup, lord veya leydiler bunlara kral ve kraliçeler de dahil olmak üzere tüm karakterler hanlardan tamamiyle şans oranlı olarak asker almaktadırlar. Yani bundan sonra hana her gittiğinizde sizi bekleyen bir asker olmayabilir, o kalenin lordu yada orada turnuva için bulunan bir lord o paralı askeri sizden önce almış olabilir.
+
+* _**Değişkenlerin etkisi:**_
+  Değişkenlerin asker sayısına etkisi (Nam / 200) + taban şeklinde hesaplanmatadır. Taban değer ise 3 ile 8 arasında rastgele olup her 200 nam başına taban'a +1 eklenmektedir.
+
 * _**Yeni eklenen paralı askerler:**_
-  Şuanda çok fazla olmasalar da (güzel isim bulursam çoğaltacağım) bunu da belirtmekte gerek gördüm. Yeni eklenen paralı askerler 5 adettir. Bunlardan birisi hanlardan da alabileceğiniz Bounty Hunter (Ödül Avcısı) ve diğer 4 tanesi ise sadece belli birimleri geliştirerek ulaşabileceğiniz, Çöl Süvarileri, Kara Şövalyeler, Kara Avcılar ve Kara Kargıcılardır.
+  Şuanda çok fazla olmasalar da (güzel isim bulursam çoğaltacağım) bunu da belirtmekte gerek gördüm. Yeni eklenen paralı askerler 5 adettir. Bunlardan birisi hanlardan da alabileceğiniz Bounty Hunter (Ödül Avcısı) ve diğer 4 tanesi ise sadece belli birimleri geliştirerek ulaşabileceğiniz, Çöl Süvarisi, Kara Şövalye, Kara Avcı ve Kara Kargıcı. Kara Şövalyeler ve Çöl Süvarilerinin hanlardan alınmamasının sebebi bu birliklerin birer kanun kaçağı olmalarıdır. O yüzden hanlarda durmaları pek hoş olmazdı. Ancak bu birimlere paralı askerleri geliştirerek ulaşmanız mümkündür.
 
-
-1. Recruiting amount of volunteer troops from villages increases with renown and relationship.
-  * module_scripts.py
-  ** Replaced:
-  *** script_update_volunteer_troops_in_village
-  
-2. Recruiting amount of troops from town tavern increases with renown.
-  * module_scripts.py
-  ** Replaced:
-  *** script_update_mercenary_units_of_towns
+* _**Yeni eklenen paralı askerlerin geliştirilmesi:**_
+  Yeni eklenen paralı askerlerin geliştirilmesi aşağıda belirtilmiştir.
+  - Harami > Çöl Süvarisi
+  - Kiralık Kılıç > Ödül Avcısı veya Kara Şövalye
+  - Eşkıya > Kara Avcı veya Kara Kargıcı
