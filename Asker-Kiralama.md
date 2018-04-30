@@ -5,7 +5,8 @@ Daha önceki Dark Night sürümünde var olan bu özellikler bu sürümde biraz 
 Köylerde bu durum iki adet değişkene bağlıdır.
 * İlişki değişkeni:
 
-*** a
+***
+a
 
 
 1. Recruiting amount of volunteer troops from villages increases with renown and relationship.
