@@ -6,6 +6,7 @@ Bu ansiklopedi sayfasında elimden geldikçe en iyi yardımı vermeye çalışt�
 * [Asker Kiralama](Asker-Kiralama)
 * [Turnuva Sistemi](Turnuva-Sistemi)
 * [Yeni Eşyalar](Yeni-Eşyalar)
+* [Modül Sisteminde Yapılan Değişiklikler](Modül-Sisteminde-Yapılan-Değişiklikler]
 
 `6. After that, compiling python creates original (English) language files.`
   `* module_info.py`
