@@ -5,25 +5,7 @@ Bu ansiklopedi sayfasında elimden geldikçe en iyi yardımı vermeye çalışt�
 İçerikler;
 * [Asker Kiralama](Asker-Kiralama)
 * [Turnuva Sistemi](Turnuva-Sistemi)
-
-[v0.1]
-3. Bet count increases with renown for tournaments.
-  * module_game_menus.py
-  ** Replaced:
-  *** menu_tournament_bet
-  * game_menus.csv
-  ** Removed:
-  *** mno_bet_100_denars
-  *** mno_bet_50_denars
-  *** mno_bet_20_denars
-  *** mno_bet_10_denars
-  *** mno_bet_5_denars
-  ** Added:
-  *** mno_bet_1
-  *** mno_bet_2
-  *** mno_bet_3
-  *** mno_bet_4
-  *** mno_bet_5
+* [Yeni Eşyalar](Yeni-Eşyalar)
   
 4. New weapons added.
   * module_items.py
