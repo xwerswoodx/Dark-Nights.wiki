@@ -4,10 +4,10 @@ Daha önceki Dark Night sürümünde var olan bu özellikler bu sürümde biraz 
 
 ***
 _**Köyden asker alma sisteminde yapılan değişiklikler;**_
-* **İlişki değişkeni:**
+*_ İlişki değişkeni:_
   İlişki değişkeni köyler için en önemli değişkenlerden biridir. Öyle ki köy ile ilişkiniz sıfır (0) altındaysa Kalradya'ya nam salmış bir kral olsanız bile köyden hiç kimse size katılmaya gönüllü olmaz. Bu yüzden hem Kalradya'ya nam salan hem de halkına iyi davranan bir kral(içe) veya lord(leydi) olmaya bakın. Tabi ki bu olumsuzluğun yanında, eğer köy ile ilişkiniz iyi ise, bu durumda da daha fazla insan size katılmaya gönüllü olacaktır. Ayrıca köy ile olan her +10 ilişki için de size katılmaya gönüllü olacak askerler daha iyi olacaklardır. Yani örnek vermem gerekir ise, ilişkinizin sıfır olduğu bir köyde çiftçi alırken, ilişkinizin on olduğu bir Svadya köyünden direkt olarak Svadyalı asker alabileceksiniz. Şuan yapılmamış olsa dahi, ilerleyen dönemde bu gönüllülerden istediğiniz kadarını almanızda ayarlanacak.
 
-* **Nam Değişkeni:**
+* _Nam Değişkeni:_
 
 1. Recruiting amount of volunteer troops from villages increases with renown and relationship.
   * module_scripts.py
