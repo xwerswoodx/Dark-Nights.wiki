@@ -27,7 +27,7 @@ Daha önceki Dark Night sürümünde var olan bu özellikler bu sürümde biraz 
   Köylerin aksine şehirlerdeki paralı askerlerin şehir ile bir bağlantısı olmaması neticesinde bu sistemde şehir ile olan ilişkinizin etkisi bulunmamaktadır. Bu sistemde her iki yüz (200) nam karşılığında bir adet fazladan paralı asker size katılmaya gönüllü olacaktır. Nam veya ilişkinin askerin seviyesi üzerinde herhangi bir etkisi olmayıp, iyi yada orta derece askerin çıkıp çıkmayacağı tamamen şansa bağlıdır.
 
 * _**Lord/Leydilerin asker alması:**_
-  Yeni sistemlerden birisi olup, lord veya leydiler bunlara kral ve kraliçeler de dahil olmak üzere tüm karakterler hanlardan tamamiyle şans oranlı olarak asker almaktadırlar. Yani bundan sonra hana her gittiğinizde sizi bekleyen bir asker olmayabilir, o kalenin lordu yada orada turnuva için bulunan bir lord o paralı askeri sizden önce almış olabilir.
+  Yeni sistemlerden birisi olup, lord veya leydiler bunlara kral ve kraliçeler de dahil olmak üzere tüm karakterler hanlardan tamamiyle şans oranlı olarak asker almaktadırlar. Yani bundan sonra hana her gittiğinizde sizi bekleyen bir asker olmayabilir, o kalenin lordu yada orada turnuva için bulunan bir lord o paralı askeri sizden önce almış olabilir. (Fikir: [frozenpainter](frozenpainter))
 
 * _**Değişkenlerin etkisi:**_
   Değişkenlerin asker sayısına etkisi (Nam / 200) + taban şeklinde hesaplanmatadır. Taban değer ise 3 ile 8 arasında rastgele olup her 200 nam başına taban'a +1 eklenmektedir.
