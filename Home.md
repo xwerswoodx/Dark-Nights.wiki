@@ -4,7 +4,7 @@ Bu ansiklopedi sayfasında elimden geldikçe en iyi yardımı vermeye çalışt�
 
 İçerikler;
 * [Asker Kiralama](Asker-Kiralama)
-* [Turnuva Sistemi](Turnuva-Sistemi) (38)
+* [Arena Sistemi](Arena-Sistemi) (38)
 * [Yeni Eşyalar](Yeni-Eşyalar)
 * [Modül Sisteminde Yapılan Değişiklikler](Modül-Sisteminde-Yapılan-Değişiklikler) (6, 14, 58, 83, 85)
 * [Giderilen Türkçeleştirme Hataları](Giderilen-Türkçeleştirme-Hataları) (7, 26, 32, 33, 42, 47, 56, 90)
