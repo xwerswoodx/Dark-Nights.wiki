@@ -39,6 +39,7 @@
 * Sancar Atı (OSP: [buz](buz))
 
 **Kitaplar**
+
 Önemli not: Buradaki kitaplar tamamen özel olarak kodlanmış olup, kitaplar için kullanılan resource [Lav](Lav)'a ait bir OSPdir.
 * Görüşünü Genişlet
 * Kalradya'da Hızlı Gezmek
