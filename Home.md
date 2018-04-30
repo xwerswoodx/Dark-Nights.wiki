@@ -31,5 +31,5 @@ Bu ansiklopedi sayfasında elimden geldikçe en iyi yardımı vermeye çalışt�
 * [Avcılık](Avcılık) (81)
 * [Savaş Yetenekleri](Savaş-Yetenekleri) (88)
 * [Krallık Savaşları](Krallık-Savaşları) (89)
-* [Giderilen Hatalar](Giderilen-Hatalar) (29, 66, 77)
+* [Giderilen Hatalar](Giderilen-Hatalar)
 * Kategorisiz (25, 35, 39, 40, 44, 46, 54, 55, 57, 61, 65, 71, 74)
