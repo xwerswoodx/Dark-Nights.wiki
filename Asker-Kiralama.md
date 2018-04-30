@@ -2,12 +2,13 @@ Bildiğiniz üzere Native modülü üzerinde han ve şehirlerden asker kiralamam
 
 Daha önceki Dark Night sürümünde var olan bu özellikler bu sürümde biraz düşürülmüş ve daha dengeli bir hale getirilmiştir. Ayrıca yine köylerden ve hanlardan sizin namınıza ve ilişkinize göre daha fazla asker almanız mümkün olacaktır.
 
-Köylerde bu durum iki adet değişkene bağlıdır.
-* İlişki değişkeni:
-
+** # Köyden asker alma sisteminde yapılan değişiklikler aşağıda belirtilmiştir;**
 ***
-a
+* **Değişiklikler:**
+* **İlişki değişkeni:**
+  İlişki değişkeni köyler için en önemli değişkenlerden biridir. Öyle ki köy ile ilişkiniz sıfır (0) altındaysa Kalradya'ya nam salmış bir kral olsanız bile köyden hiç kimse size katılmaya gönüllü olmaz. Bu yüzden hem Kalradya'ya nam salan hem de halkına iyi davranan bir kral(içe) veya lord(leydi) olmaya bakın. Tabi ki bu olumsuzluğun yanında, eğer köy ile ilişkiniz iyi ise, bu durumda da daha fazla insan size katılmaya gönüllü olacaktır. Ayrıca köy ile olan her +10 ilişki için de size katılmaya gönüllü olacak askerler daha iyi olacaklardır. Yani örnek vermem gerekir ise, ilişkinizin sıfır olduğu bir köyde çiftçi alırken, ilişkinizin on olduğu bir Svadya köyünden direkt olarak Svadyalı asker alabileceksiniz. Şuan yapılmamış olsa dahi, ilerleyen dönemde bu gönüllülerden istediğiniz kadarını almanızda ayarlanacak.
 
+* **Nam Değişkeni:**
 
 1. Recruiting amount of volunteer troops from villages increases with renown and relationship.
   * module_scripts.py
