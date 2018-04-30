@@ -4,6 +4,7 @@ Bu ansiklopedi sayfasında elimden geldikçe en iyi yardımı vermeye çalışt�
 
 İçerikler;
 * [Asker Kiralama](Asker-Kiralama)
+* [Turnuva Sistemi](Turnuva-Sistemi)
 
 [v0.1]
 3. Bet count increases with renown for tournaments.
