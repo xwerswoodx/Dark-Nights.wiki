@@ -7,55 +7,8 @@ Bu ansiklopedi sayfasında elimden geldikçe en iyi yardımı vermeye çalışt�
 * [Turnuva Sistemi](Turnuva-Sistemi)
 * [Yeni Eşyalar](Yeni-Eşyalar)
 * [Modül Sisteminde Yapılan Değişiklikler](Modül-Sisteminde-Yapılan-Değişiklikler)
+* [Türkçeleştirme Hataları](Türkçeleştirme-Hataları)
 
-`6. After that, compiling python creates original (English) language files.`
-  `* module_info.py`
-  `** Added:`
-  `*** language_dir`
-  `* process_dialogs.py`
-  `** Edited:`
-  `*** def_save_sentences`
-  `* process_factions.py`
-  `** Edited:`
-  `*** def_save_factions`
-  `* process_game_menus.py`
-  `** Edited:`
-  `*** def_save_game_menus`
-  `*** def_save_game_menu_item`
-  `* process_items.py`
-  `** Edited:`
-  `*** def_write_items`
-  `* process_strings.py`
-  `** Edited:`
-  `*** def_save_strings`
-  `* process_info_pages.py`
-  `** Edited:`
-  `*** def_save_info_pages`
-  `* process_operations.py`
-  `** Edited:`
-  `*** def_save_quick_strings`
-  `* process_item_modifiers.py`
-  `** Added:`
-  `*** def_write_imods`
-  `* process_parties.py`
-  `** Edited:`
-  `*** def_save_parties`
-  `* process_party_tmps.py`
-  `** Edited:`
-  `*** def_save_party_templates`
-  `* process_quests.py`
-  `** Edited:`
-  `*** def_save_quests`
-  `* process_skills.py`
-  `** Edited:`
-  `*** def_save_skills`
-  `* process_troops.py`
-  `** Edited:`
-  `*** def_save_troops`
-  `* process_skins.py`
-  `** Edited:`
-  `*** def_export_skins`
-  
 `7. Some of Turkish translate mistakes fixed.`
   `* dialogs.csv`
   `** Removed:`
