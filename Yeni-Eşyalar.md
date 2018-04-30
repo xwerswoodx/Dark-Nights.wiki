@@ -32,8 +32,6 @@
 * Tahta Yay (OSP: [frozenpainter](frozenpainter))
 * Kergit Yayı (OSP: [frozenpainter](frozenpainter))
 
-**Zırhlar**
-
 **Binekler**
 * Deve (OSP: [xenoargh](xenoargh))
 * Fil (OSP: [Rihadoon](Rihadoon))
@@ -61,7 +59,7 @@
 * Silah Talimi: Kundaklı Yay Kullanmak
 * Silah Talimi: Saldırıyı Engelle
 
-** Yiyecekler**
+**Yiyecekler**
 * Yaban Domuzu Eti
 * Geyik Eti
 * Balık (OSP: [Fireman](Fireman))
