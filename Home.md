@@ -3,7 +3,7 @@ Dark-Nights xwerswoodx (Porshy) tarafından yazılmış, Native modül sistemini
 Bu ansiklopedi sayfasında elimden geldikçe en iyi yardımı vermeye çalıştım. Ancak anlaşılmayan yerleri sormaktan çekinmeyin.
 
 İçerikler;
-* [Asker_Kiralama](Asker Kiralama)
+* [Asker-Kiralama](Asker Kiralama)
 
 [v0.1]
 1. Recruiting amount of volunteer troops from villages increases with renown and relationship.
